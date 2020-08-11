@@ -1,1 +1,2 @@
-Welcome to the Game-Machine wiki!
+Welcome to the **Laser Strike** Game Machine wiki !!
+
