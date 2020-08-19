@@ -41,7 +41,7 @@ Aim the targets|Should produce laser and should move in the desired direction wi
 
 user|system function
 -|-
-Shoot the laser|Sense light,Buzzer sound
+Shoot the laser|Sense light, Buzzer sound
 
 
 **Notification**
