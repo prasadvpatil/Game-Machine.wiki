@@ -1,4 +1,4 @@
-****DESIGNERS ****
+**DESIGNERS**
 
 1.	Prasad V Patil
 2.	Prabhas K Deshpande
